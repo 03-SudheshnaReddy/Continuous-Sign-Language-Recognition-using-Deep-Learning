@@ -1,0 +1,542 @@
+Actual_Label_Encoded,Predicted_Label_Encoded,Actual_Label,Predicted_Label
+53,53,i am very happy,i am very happy
+7,7,congratulations,congratulations
+64,64,i got hurt,i got hurt
+64,64,i got hurt,i got hurt
+23,23,he she is my friend,he she is my friend
+75,75,it does not make any difference to me,it does not make any difference to me
+52,52,i am tired,i am tired
+57,57,i do not like it,i do not like it
+43,43,i am hungry,i am hungry
+10,10,do not abuse him,do not abuse him
+113,113,what happened,what happened
+126,126,why are you disappointed,why are you disappointed
+92,92,speak softly,speak softly
+91,91,shall we go outside,shall we go outside
+35,35,i am afraid of that,i am afraid of that
+25,25,help me,help me
+35,35,i am afraid of that,i am afraid of that
+77,77,let him take time,let him take time
+62,62,i enjoyed a lot,i enjoyed a lot
+118,118,where are you from,where are you from
+12,12,do not hurt me,do not hurt me
+81,81,my name is xxxxxxxx,my name is xxxxxxxx
+115,115,what is your phone number,what is your phone number
+130,130,"you can do anything, i do not care","you can do anything, i do not care"
+45,45,i am in dilemma what to do,i am in dilemma what to do
+46,46,i am not really sure,i am not really sure
+55,60,i cannot help you there,i don t like it
+129,129,you are welcome,you are welcome
+15,15,do not worry,do not worry
+77,77,let him take time,let him take time
+54,54,i can not help you there,i can not help you there
+11,11,do not be stubborn,do not be stubborn
+48,48,i am really not sure,i am really not sure
+56,56,i do not agree,i do not agree
+5,5,can you repeat that please,can you repeat that please
+87,87,pour some more water into the glass,pour some more water into the glass
+3,3,can i help u,can i help u
+114,114,what have you planned for your career,what have you planned for your career
+126,126,why are you disappointed,why are you disappointed
+2,2,bring water for me,bring water for me
+125,132,why are you crying,"you do anything, i do not care"
+56,56,i do not agree,i do not agree
+67,67,i need water,i need water
+11,11,do not be stubborn,do not be stubborn
+13,13,do not make me angry,do not make me angry
+120,120,which collegeschool are u from,which collegeschool are u from
+12,12,do not hurt me,do not hurt me
+16,16,do you need something,do you need something
+68,68,i promise,i promise
+16,16,do you need something,do you need something
+77,77,let him take time,let him take time
+105,105,what did you tell him,what did you tell him
+35,35,i am afraid of that,i am afraid of that
+133,133,"you need a medicine, take this one","you need a medicine, take this one"
+7,7,congratulations,congratulations
+119,119,which college school are you from,which college school are you from
+33,33,i am (age),i am (age)
+57,57,i do not like it,i do not like it
+6,6,comb your hair,comb your hair
+49,49,i am sitting in the class,i am sitting in the class
+5,5,can you repeat that please,can you repeat that please
+101,101,we are all with you,we are all with you
+40,38,i am feeling cold,i am crying
+102,102,wear the shirt,wear the shirt
+27,27,how are things,how are things
+70,8,i somehow got to know about it,could you please talk slower
+0,0,are you free today,are you free today
+82,82,nice to meet you,nice to meet you
+105,105,what did you tell him,what did you tell him
+1,1,are you hiding something,are you hiding something
+82,82,nice to meet you,nice to meet you
+90,90,serve the food,serve the food
+94,94,tell me truth,tell me truth
+89,89,prepare the bed,prepare the bed
+4,4,can i help you,can i help you
+9,9,do me a favour,do me a favour
+5,5,can you repeat that please,can you repeat that please
+123,123,who are you,who are you
+111,105,what do you want to become,what did you tell him
+62,62,i enjoyed a lot,i enjoyed a lot
+131,131,you can do it,you can do it
+52,52,i am tired,i am tired
+53,53,i am very happy,i am very happy
+69,69,i really appreciate it,i really appreciate it
+132,132,"you do anything, i do not care","you do anything, i do not care"
+16,16,do you need something,do you need something
+102,102,wear the shirt,wear the shirt
+11,11,do not be stubborn,do not be stubborn
+24,24,he would be coming today,he would be coming today
+118,118,where are you from,where are you from
+66,66,i love you,i love you
+105,105,what did you tell him,what did you tell him
+131,131,you can do it,you can do it
+107,107,what do u think,what do u think
+98,98,try to understand,try to understand
+29,29,how can i trust you,how can i trust you
+25,25,help me,help me
+16,16,do you need something,do you need something
+76,76,it was nice chatting with you,it was nice chatting with you
+99,99,turn on light turn off light,turn on light turn off light
+29,29,how can i trust you,how can i trust you
+47,47,i am really grateful,i am really grateful
+71,71,i was stopped by some one,i was stopped by some one
+13,13,do not make me angry,do not make me angry
+14,14,do not take it to the heart,do not take it to the heart
+28,28,how can i help you,how can i help you
+24,24,he would be coming today,he would be coming today
+26,26,hi how are you,hi how are you
+26,26,hi how are you,hi how are you
+64,64,i got hurt,i got hurt
+51,51,i am suffering from fever,i am suffering from fever
+70,70,i somehow got to know about it,i somehow got to know about it
+97,97,this place is beautiful,this place is beautiful
+18,18,had your food,had your food
+112,112,what happend,what happend
+90,90,serve the food,serve the food
+123,123,who are you,who are you
+28,28,how can i help you,how can i help you
+20,20,he is going into the room,he is going into the room
+5,5,can you repeat that please,can you repeat that please
+46,46,i am not really sure,i am not really sure
+56,56,i do not agree,i do not agree
+9,9,do me a favour,do me a favour
+71,14,i was stopped by some one,do not take it to the heart
+22,22,he is on the way,he is on the way
+99,99,turn on light turn off light,turn on light turn off light
+122,122,which school-college are you from,which school-college are you from
+49,49,i am sitting in the class,i am sitting in the class
+114,114,what have you planned for your career,what have you planned for your career
+21,82,he is my friend,nice to meet you
+11,11,do not be stubborn,do not be stubborn
+101,101,we are all with you,we are all with you
+9,9,do me a favour,do me a favour
+56,56,i do not agree,i do not agree
+70,70,i somehow got to know about it,i somehow got to know about it
+89,89,prepare the bed,prepare the bed
+57,57,i do not like it,i do not like it
+8,8,could you please talk slower,could you please talk slower
+13,13,do not make me angry,do not make me angry
+94,94,tell me truth,tell me truth
+18,18,had your food,had your food
+72,72,i was stopped by someone,i was stopped by someone
+11,11,do not be stubborn,do not be stubborn
+84,84,now onwards he will never hurt you,now onwards he will never hurt you
+55,55,i cannot help you there,i cannot help you there
+30,30,how dare you,how dare you
+116,118,what you want,where are you from
+15,15,do not worry,do not worry
+6,6,comb your hair,comb your hair
+14,14,do not take it to the heart,do not take it to the heart
+65,65,i like you i love you,i like you i love you
+1,1,are you hiding something,are you hiding something
+50,50,i am so sorry to hear that,i am so sorry to hear that
+19,19,he came by train,he came by train
+19,27,he came by train,how are things
+2,2,bring water for me,bring water for me
+49,49,i am sitting in the class,i am sitting in the class
+1,1,are you hiding something,are you hiding something
+81,81,my name is xxxxxxxx,my name is xxxxxxxx
+129,129,you are welcome,you are welcome
+6,6,comb your hair,comb your hair
+0,0,are you free today,are you free today
+115,115,what is your phone number,what is your phone number
+19,19,he came by train,he came by train
+83,83,no need to worry dont worry,no need to worry dont worry
+8,8,could you please talk slower,could you please talk slower
+25,25,help me,help me
+25,25,help me,help me
+83,83,no need to worry dont worry,no need to worry dont worry
+102,102,wear the shirt,wear the shirt
+14,14,do not take it to the heart,do not take it to the heart
+92,92,speak softly,speak softly
+115,115,what is your phone number,what is your phone number
+27,27,how are things,how are things
+51,51,i am suffering from fever,i am suffering from fever
+110,27,what do you think,how are things
+65,65,i like you i love you,i like you i love you
+114,114,what have you planned for your career,what have you planned for your career
+116,116,what you want,what you want
+121,121,which collegeschool are you from,which collegeschool are you from
+89,89,prepare the bed,prepare the bed
+57,57,i do not like it,i do not like it
+117,62,when will the train leave,i enjoyed a lot
+51,51,i am suffering from fever,i am suffering from fever
+33,33,i am (age),i am (age)
+13,13,do not make me angry,do not make me angry
+5,5,can you repeat that please,can you repeat that please
+65,65,i like you i love you,i like you i love you
+0,0,are you free today,are you free today
+83,83,no need to worry dont worry,no need to worry dont worry
+2,2,bring water for me,bring water for me
+110,110,what do you think,what do you think
+96,96,that is so kind of you,that is so kind of you
+59,59,i do not mind it,i do not mind it
+42,42,i am fine. thank you sir,i am fine. thank you sir
+87,87,pour some more water into the glass,pour some more water into the glass
+14,14,do not take it to the heart,do not take it to the heart
+75,75,it does not make any difference to me,it does not make any difference to me
+111,111,what do you want to become,what do you want to become
+37,67,i am cold,i need water
+28,28,how can i help you,how can i help you
+4,4,can i help you,can i help you
+14,12,do not take it to the heart,do not hurt me
+50,50,i am so sorry to hear that,i am so sorry to hear that
+80,83,my name is xxxxxx,no need to worry dont worry
+23,23,he she is my friend,he she is my friend
+2,2,bring water for me,bring water for me
+100,100,turn on turn off light,turn on turn off light
+127,109,you are bad,what do you do
+17,17,go and sleep,go and sleep
+26,26,hi how are you,hi how are you
+103,103,what are you doing,what are you doing
+11,11,do not be stubborn,do not be stubborn
+38,38,i am crying,i am crying
+127,127,you are bad,you are bad
+52,52,i am tired,i am tired
+127,127,you are bad,you are bad
+113,113,what happened,what happened
+82,82,nice to meet you,nice to meet you
+90,90,serve the food,serve the food
+129,129,you are welcome,you are welcome
+83,83,no need to worry dont worry,no need to worry dont worry
+129,129,you are welcome,you are welcome
+56,56,i do not agree,i do not agree
+76,76,it was nice chatting with you,it was nice chatting with you
+39,39,i am feeling bored,i am feeling bored
+91,91,shall we go outside,shall we go outside
+27,27,how are things,how are things
+17,11,go and sleep,do not be stubborn
+103,103,what are you doing,what are you doing
+77,76,let him take time,it was nice chatting with you
+67,67,i need water,i need water
+10,10,do not abuse him,do not abuse him
+73,73,iam fine. thank you sir,iam fine. thank you sir
+68,68,i promise,i promise
+98,98,try to understand,try to understand
+28,4,how can i help you,can i help you
+10,10,do not abuse him,do not abuse him
+84,84,now onwards he will never hurt you,now onwards he will never hurt you
+133,133,"you need a medicine, take this one","you need a medicine, take this one"
+132,132,"you do anything, i do not care","you do anything, i do not care"
+13,13,do not make me angry,do not make me angry
+58,58,i do not mean it,i do not mean it
+38,67,i am crying,i need water
+0,0,are you free today,are you free today
+30,30,how dare you,how dare you
+9,101,do me a favour,we are all with you
+67,67,i need water,i need water
+128,2,you are good,bring water for me
+35,35,i am afraid of that,i am afraid of that
+69,69,i really appreciate it,i really appreciate it
+85,85,now onwards she will never hurt you,now onwards she will never hurt you
+93,93,take care of yourself,take care of yourself
+56,56,i do not agree,i do not agree
+93,93,take care of yourself,take care of yourself
+113,113,what happened,what happened
+47,47,i am really grateful,i am really grateful
+96,96,that is so kind of you,that is so kind of you
+129,129,you are welcome,you are welcome
+8,8,could you please talk slower,could you please talk slower
+41,41,i am fine thank you sir,i am fine thank you sir
+16,16,do you need something,do you need something
+115,115,what is your phone number,what is your phone number
+56,56,i do not agree,i do not agree
+25,25,help me,help me
+91,91,shall we go outside,shall we go outside
+71,71,i was stopped by some one,i was stopped by some one
+18,18,had your food,had your food
+84,84,now onwards he will never hurt you,now onwards he will never hurt you
+31,31,how old are you,how old are you
+133,133,"you need a medicine, take this one","you need a medicine, take this one"
+45,45,i am in dilemma what to do,i am in dilemma what to do
+43,43,i am hungry,i am hungry
+30,30,how dare you,how dare you
+33,33,i am (age),i am (age)
+62,62,i enjoyed a lot,i enjoyed a lot
+117,117,when will the train leave,when will the train leave
+44,44,i am in dilemma,i am in dilemma
+50,50,i am so sorry to hear that,i am so sorry to hear that
+117,117,when will the train leave,when will the train leave
+6,6,comb your hair,comb your hair
+35,35,i am afraid of that,i am afraid of that
+128,128,you are good,you are good
+11,14,do not be stubborn,do not take it to the heart
+41,41,i am fine thank you sir,i am fine thank you sir
+41,41,i am fine thank you sir,i am fine thank you sir
+93,93,take care of yourself,take care of yourself
+6,6,comb your hair,comb your hair
+5,5,can you repeat that please,can you repeat that please
+70,70,i somehow got to know about it,i somehow got to know about it
+26,26,hi how are you,hi how are you
+134,134,"you need medicine , take this one","you need medicine , take this one"
+68,68,i promise,i promise
+2,2,bring water for me,bring water for me
+28,28,how can i help you,how can i help you
+12,12,do not hurt me,do not hurt me
+91,91,shall we go outside,shall we go outside
+53,53,i am very happy,i am very happy
+43,43,i am hungry,i am hungry
+95,95,thank you so much,thank you so much
+90,90,serve the food,serve the food
+14,14,do not take it to the heart,do not take it to the heart
+69,69,i really appreciate it,i really appreciate it
+50,50,i am so sorry to hear that,i am so sorry to hear that
+9,9,do me a favour,do me a favour
+20,20,he is going into the room,he is going into the room
+98,82,try to understand,nice to meet you
+47,47,i am really grateful,i am really grateful
+92,92,speak softly,speak softly
+53,57,i am very happy,i do not like it
+74,74,it does not make a diffrence to me,it does not make a diffrence to me
+31,31,how old are you,how old are you
+13,13,do not make me angry,do not make me angry
+64,64,i got hurt,i got hurt
+125,125,why are you crying,why are you crying
+5,5,can you repeat that please,can you repeat that please
+17,17,go and sleep,go and sleep
+56,56,i do not agree,i do not agree
+96,96,that is so kind of you,that is so kind of you
+87,87,pour some more water into the glass,pour some more water into the glass
+0,0,are you free today,are you free today
+12,12,do not hurt me,do not hurt me
+56,56,i do not agree,i do not agree
+13,13,do not make me angry,do not make me angry
+5,7,can you repeat that please,congratulations
+95,95,thank you so much,thank you so much
+124,124,why are you angry,why are you angry
+7,7,congratulations,congratulations
+116,116,what you want,what you want
+6,6,comb your hair,comb your hair
+124,124,why are you angry,why are you angry
+8,8,could you please talk slower,could you please talk slower
+75,75,it does not make any difference to me,it does not make any difference to me
+118,118,where are you from,where are you from
+31,31,how old are you,how old are you
+116,28,what you want,how can i help you
+8,8,could you please talk slower,could you please talk slower
+47,47,i am really grateful,i am really grateful
+128,128,you are good,you are good
+10,10,do not abuse him,do not abuse him
+92,99,speak softly,turn on light turn off light
+17,17,go and sleep,go and sleep
+88,88,pour some water into the glass,pour some water into the glass
+11,11,do not be stubborn,do not be stubborn
+55,55,i cannot help you there,i cannot help you there
+8,130,could you please talk slower,"you can do anything, i do not care"
+40,40,i am feeling cold,i am feeling cold
+114,114,what have you planned for your career,what have you planned for your career
+93,93,take care of yourself,take care of yourself
+50,50,i am so sorry to hear that,i am so sorry to hear that
+58,56,i do not mean it,i do not agree
+8,130,could you please talk slower,"you can do anything, i do not care"
+10,11,do not abuse him,do not be stubborn
+13,13,do not make me angry,do not make me angry
+1,1,are you hiding something,are you hiding something
+78,64,my name is,i got hurt
+63,63,i enjoyed alot,i enjoyed alot
+102,102,wear the shirt,wear the shirt
+56,39,i do not agree,i am feeling bored
+97,97,this place is beautiful,this place is beautiful
+86,86,pour some more water in the glass,pour some more water in the glass
+67,67,i need water,i need water
+45,45,i am in dilemma what to do,i am in dilemma what to do
+118,118,where are you from,where are you from
+96,96,that is so kind of you,that is so kind of you
+12,12,do not hurt me,do not hurt me
+97,97,this place is beautiful,this place is beautiful
+132,132,"you do anything, i do not care","you do anything, i do not care"
+67,67,i need water,i need water
+15,12,do not worry,do not hurt me
+43,43,i am hungry,i am hungry
+123,123,who are you,who are you
+46,46,i am not really sure,i am not really sure
+94,94,tell me truth,tell me truth
+39,39,i am feeling bored,i am feeling bored
+29,29,how can i trust you,how can i trust you
+10,10,do not abuse him,do not abuse him
+126,126,why are you disappointed,why are you disappointed
+12,12,do not hurt me,do not hurt me
+40,40,i am feeling cold,i am feeling cold
+29,29,how can i trust you,how can i trust you
+110,103,what do you think,what are you doing
+47,47,i am really grateful,i am really grateful
+7,106,congratulations,what do u do
+0,0,are you free today,are you free today
+125,124,why are you crying,why are you angry
+68,68,i promise,i promise
+20,20,he is going into the room,he is going into the room
+15,15,do not worry,do not worry
+76,76,it was nice chatting with you,it was nice chatting with you
+17,17,go and sleep,go and sleep
+106,106,what do u do,what do u do
+98,98,try to understand,try to understand
+123,115,who are you,what is your phone number
+1,1,are you hiding something,are you hiding something
+22,22,he is on the way,he is on the way
+22,22,he is on the way,he is on the way
+131,131,you can do it,you can do it
+83,83,no need to worry dont worry,no need to worry dont worry
+108,108,what do u want to become,what do u want to become
+4,4,can i help you,can i help you
+60,60,i don t like it,i don t like it
+101,101,we are all with you,we are all with you
+133,133,"you need a medicine, take this one","you need a medicine, take this one"
+61,61,i don t mean it,i don t mean it
+69,69,i really appreciate it,i really appreciate it
+1,1,are you hiding something,are you hiding something
+12,12,do not hurt me,do not hurt me
+12,15,do not hurt me,do not worry
+30,30,how dare you,how dare you
+24,24,he would be coming today,he would be coming today
+18,18,had your food,had your food
+127,127,you are bad,you are bad
+43,43,i am hungry,i am hungry
+2,2,bring water for me,bring water for me
+15,96,do not worry,that is so kind of you
+62,62,i enjoyed a lot,i enjoyed a lot
+114,114,what have you planned for your career,what have you planned for your career
+126,126,why are you disappointed,why are you disappointed
+6,2,comb your hair,bring water for me
+104,104,what did u tell him,what did u tell him
+89,89,prepare the bed,prepare the bed
+97,97,this place is beautiful,this place is beautiful
+14,14,do not take it to the heart,do not take it to the heart
+94,94,tell me truth,tell me truth
+20,20,he is going into the room,he is going into the room
+12,12,do not hurt me,do not hurt me
+38,67,i am crying,i need water
+49,49,i am sitting in the class,i am sitting in the class
+40,40,i am feeling cold,i am feeling cold
+103,103,what are you doing,what are you doing
+133,22,"you need a medicine, take this one",he is on the way
+20,20,he is going into the room,he is going into the room
+32,32,i am (21),i am (21)
+52,52,i am tired,i am tired
+70,69,i somehow got to know about it,i really appreciate it
+9,9,do me a favour,do me a favour
+69,69,i really appreciate it,i really appreciate it
+124,124,why are you angry,why are you angry
+95,95,thank you so much,thank you so much
+109,109,what do you do,what do you do
+77,77,let him take time,let him take time
+8,132,could you please talk slower,"you do anything, i do not care"
+98,98,try to understand,try to understand
+127,127,you are bad,you are bad
+18,56,had your food,i do not agree
+99,99,turn on light turn off light,turn on light turn off light
+56,56,i do not agree,i do not agree
+10,10,do not abuse him,do not abuse him
+89,89,prepare the bed,prepare the bed
+39,39,i am feeling bored,i am feeling bored
+132,132,"you do anything, i do not care","you do anything, i do not care"
+8,132,could you please talk slower,"you do anything, i do not care"
+24,24,he would be coming today,he would be coming today
+94,94,tell me truth,tell me truth
+31,31,how old are you,how old are you
+92,92,speak softly,speak softly
+58,58,i do not mean it,i do not mean it
+36,36,i am bored,i am bored
+1,1,are you hiding something,are you hiding something
+95,95,thank you so much,thank you so much
+128,128,you are good,you are good
+27,27,how are things,how are things
+15,15,do not worry,do not worry
+49,49,i am sitting in the class,i am sitting in the class
+91,90,shall we go outside,serve the food
+7,7,congratulations,congratulations
+54,54,i can not help you there,i can not help you there
+22,22,he is on the way,he is on the way
+7,7,congratulations,congratulations
+91,91,shall we go outside,shall we go outside
+68,68,i promise,i promise
+31,31,how old are you,how old are you
+124,124,why are you angry,why are you angry
+4,25,can i help you,help me
+128,128,you are good,you are good
+14,14,do not take it to the heart,do not take it to the heart
+19,19,he came by train,he came by train
+95,95,thank you so much,thank you so much
+76,76,it was nice chatting with you,it was nice chatting with you
+39,52,i am feeling bored,i am tired
+7,7,congratulations,congratulations
+131,131,you can do it,you can do it
+23,23,he she is my friend,he she is my friend
+99,99,turn on light turn off light,turn on light turn off light
+123,123,who are you,who are you
+10,10,do not abuse him,do not abuse him
+109,103,what do you do,what are you doing
+27,27,how are things,how are things
+2,2,bring water for me,bring water for me
+90,90,serve the food,serve the food
+4,4,can i help you,can i help you
+9,9,do me a favour,do me a favour
+9,9,do me a favour,do me a favour
+4,68,can i help you,i promise
+75,75,it does not make any difference to me,it does not make any difference to me
+19,19,he came by train,he came by train
+16,16,do you need something,do you need something
+76,76,it was nice chatting with you,it was nice chatting with you
+34,34,i am 21,i am 21
+38,38,i am crying,i am crying
+0,0,are you free today,are you free today
+82,82,nice to meet you,nice to meet you
+103,103,what are you doing,what are you doing
+46,46,i am not really sure,i am not really sure
+51,51,i am suffering from fever,i am suffering from fever
+38,67,i am crying,i need water
+30,30,how dare you,how dare you
+97,97,this place is beautiful,this place is beautiful
+82,82,nice to meet you,nice to meet you
+131,131,you can do it,you can do it
+101,101,we are all with you,we are all with you
+15,15,do not worry,do not worry
+113,115,what happened,what is your phone number
+96,96,that is so kind of you,that is so kind of you
+26,26,hi how are you,hi how are you
+125,125,why are you crying,why are you crying
+65,65,i like you i love you,i like you i love you
+126,126,why are you disappointed,why are you disappointed
+124,124,why are you angry,why are you angry
+111,52,what do you want to become,i am tired
+51,51,i am suffering from fever,i am suffering from fever
+93,93,take care of yourself,take care of yourself
+79,79,my name is pravallika,my name is pravallika
+84,84,now onwards he will never hurt you,now onwards he will never hurt you
+109,103,what do you do,what are you doing
+111,111,what do you want to become,what do you want to become
+117,69,when will the train leave,i really appreciate it
+12,12,do not hurt me,do not hurt me
+64,64,i got hurt,i got hurt
+56,56,i do not agree,i do not agree
+4,4,can i help you,can i help you
+29,29,how can i trust you,how can i trust you
+71,75,i was stopped by some one,it does not make any difference to me
+53,53,i am very happy,i am very happy
+52,52,i am tired,i am tired
+45,45,i am in dilemma what to do,i am in dilemma what to do
+11,11,do not be stubborn,do not be stubborn
+13,13,do not make me angry,do not make me angry
+110,103,what do you think,what are you doing
+125,125,why are you crying,why are you crying
