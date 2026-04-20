@@ -93,15 +93,38 @@ The BiLSTM model contains a bidirectional LSTM layer followed by dropout and a f
 - **Fully Connected Layer (`256 -> 136`):** Converts the LSTM output features into class scores for 136 sentence classes.
 - **Output Layer:** Produces the final predicted sentence class using softmax probabilities.
 
-```mermaid
-flowchart TD
-    A["Input Sequence<br>(80 x 225)"] --> B["Bidirectional LSTM<br>(128 units)"]
-    B --> C["Dropout<br>(p = 0.3)"]
-    C --> D["Fully Connected Layer<br>(256 -> 136)"]
-    D --> E["Output<br>Sentence Class"]
-```
+**LSTM Architecture:**
 
-<p align="center"><em>Figure 2: LSTM Model Architecture</em></p>
+```text
++---------------------------+
+|      Input Sequence       |
+|        (80 x 225)         |
++---------------------------+
+             |
+             v
++---------------------------+
+|     Bidirectional LSTM    |
+|        (128 units)        |
++---------------------------+
+             |
+             v
++---------------------------+
+|          Dropout          |
+|         (p = 0.3)         |
++---------------------------+
+             |
+             v
++---------------------------+
+|   Fully Connected Layer   |
+|        (256 -> 136)       |
++---------------------------+
+             |
+             v
++---------------------------+
+|           Output          |
+|      Sentence Class       |
++---------------------------+
+```
 
 **Transformer Model:**
 
@@ -114,17 +137,49 @@ flowchart TD
 - **Fully Connected Layer (`128 -> 136`):** Maps learned features to 136 output classes.
 - **Output Layer:** Produces final sentence prediction using softmax.
 
-```mermaid
-flowchart TD
-    A["Input Sequence<br>(80 x 225)"] --> B["Linear Layer<br>(225 -> 128)"]
-    B --> C["Positional Encoding"]
-    C --> D["Transformer Encoder<br>(2 Layers)"]
-    D --> E["Dropout<br>(p = 0.5)"]
-    E --> F["Fully Connected Layer<br>(128 -> 136)"]
-    F --> G["Output<br>Sentence Class"]
-```
+**Transformer Architecture:**
 
-<p align="center"><em>Figure 3: Transformer Model Architecture</em></p>
+```text
++---------------------------+
+|      Input Sequence       |
+|        (80 x 225)         |
++---------------------------+
+             |
+             v
++---------------------------+
+|        Linear Layer       |
+|        (225 -> 128)       |
++---------------------------+
+             |
+             v
++---------------------------+
+|    Positional Encoding    |
++---------------------------+
+             |
+             v
++---------------------------+
+|    Transformer Encoder    |
+|        (2 Layers)         |
++---------------------------+
+             |
+             v
++---------------------------+
+|          Dropout          |
+|         (p = 0.5)         |
++---------------------------+
+             |
+             v
++---------------------------+
+|   Fully Connected Layer   |
+|        (128 -> 136)       |
++---------------------------+
+             |
+             v
++---------------------------+
+|           Output          |
+|      Sentence Class       |
++---------------------------+
+```
 
 ### 3.3 Reason for Choosing the Architecture
 
